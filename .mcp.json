@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xhs": {
+      "command": "npx",
+      "args": ["@sillyl12324/xhs-mcp@latest", "--stdio"]
+    }
+  }
+}

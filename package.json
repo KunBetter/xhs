@@ -1,0 +1,29 @@
+{
+  "name": "xhs",
+  "version": "1.0.0",
+  "description": "小红书 (Xiaohongshu / RedNote) MCP Server 配置项目 — 通过 Claude Code MCP 工具实现对小红书平台的搜索、阅读、评论、点赞、发布等操作",
+  "private": true,
+  "scripts": {
+    "mcp": "npx @sillyl12324/xhs-mcp --stdio",
+    "mcp:http": "npx @sillyl12324/xhs-mcp --http",
+    "mcp:help": "npx @sillyl12324/xhs-mcp --help",
+    "install:browser": "npx playwright install chromium",
+    "ls": "npm ls --depth=0",
+    "update": "npm install @sillyl12324/xhs-mcp@latest"
+  },
+  "keywords": [
+    "xiaohongshu",
+    "rednote",
+    "小红书",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "playwright",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@sillyl12324/xhs-mcp": "^2.7.0"
+  }
+}
