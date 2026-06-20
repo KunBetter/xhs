@@ -197,7 +197,7 @@ npx @sillyl12324/xhs-mcp --http --port 3456
 1. **获取内容** — 用 `xhs_get_note` 获取笔记完整内容（`describeImages: true` 获取图片理解）
 2. **质量评估** — 按 `knowledge-base/quality-assessment.md` 的 8 维度评分（满分 100）
    - 先检查一票否决项（纯广告/事实错误/价值观问题/内容过短/不相关）
-   - 🟢 ≥70 → 完整归档 · 🟡 50-69 → 精简归档 · 🔴 <50 → 记入 `rejected-log.md`，停止后续流程
+   - 🟢 ≥70 → 完整归档 · 🟡 50-69 → 精简归档 · 🔴 <50 → 跳过，不记录
 3. **深度分析** — 提炼核心论点、逻辑链、关键概念、价值判断、评论区洞察
 4. **归类打标签** — 按 `knowledge-base/categories/categories.md` 中的分类体系分配分类和标签
 5. **归档写入** — 按 `knowledge-base/templates/article-template.md` 模板写入 `knowledge-base/articles/YYYY-MM-DD-slug.md`
@@ -213,7 +213,6 @@ knowledge-base/
 ├── README.md              # 知识库说明
 ├── INDEX.md               # 主索引（分类/标签/时间线）
 ├── quality-assessment.md  # 质量评估体系（8维评分）
-├── rejected-log.md        # 不合格文章记录
 ├── categories/
 │   └── categories.md      # 分类体系
 ├── articles/              # 单篇文章归档
@@ -227,7 +226,7 @@ knowledge-base/
 **必须先评分，再决定是否归档。** 评分标准见 `quality-assessment.md`：
 - 8 维度：原创性(15) · 信息密度(15) · 逻辑(15) · 结构(15) · 可操作性(10) · 数据案例(10) · 作者可信度(10) · 评论区增量(10)
 - 一票否决：纯广告、事实性错误严重、价值观问题、内容过短(<200字)、完全不相关
-- 阈值：🟢 ≥70 完整归档 · 🟡 50-69 精简归档 · 🔴 <50 不入库
+- 阈值：🟢 ≥70 完整归档 · 🟡 50-69 精简归档 · 🔴 <50 不归档直接跳过
 
 ## 添加/更换 MCP Server 的步骤 / Adding or changing MCP servers
 
